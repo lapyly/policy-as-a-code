@@ -1,0 +1,17 @@
+{
+  "logging": {
+    "retention_days": 365,
+    "contains_personal_data": true
+  },
+  "encryption": {
+    "at_rest": true,
+    "algorithm": "AES-256"
+  },
+  "access_control": {
+    "mfa_enabled": false
+  },
+  "data": {
+    "retention_days": 180,
+    "regional_segmentation": true
+  }
+}
